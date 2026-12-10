@@ -2,10 +2,11 @@
 	"@metadata": {
 		"authors": [
 			"Dianliang233",
-			"Xiplus"
+			"Xiplus",
+			"胡大夫"
 		]
 	},
-	"structurednav-desc": "允许创建结构化的、可供极其阅读的的导航，并将其用于条目中。",
+	"structurednav-desc": "允许创建用于条目的结构化、机器可读导航。",
 	"structurednav-reserved-username": "StructuredNavigation脚本",
 	"structurednav-nav-not-found-title": "名为“$1”的的导航尚不存在。",
 	"structurednav-nav-not-found-summary": "您可以创建它。",
