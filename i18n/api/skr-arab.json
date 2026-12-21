@@ -1,0 +1,21 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"apihelp-query+structurednavigationexamples-summary": "StructuredNavigation ایکسٹینشن توں گھدیاں ساریاں رہنمائی مثالاں دا JSON گھندی ہے۔ ایہ اوں ایکسٹینشن سافٹ ویئر دے ورژن توں ہوسی جیڑھا وکی نصب کیتے۔",
+	"apihelp-query+structurednavigationexamples-example": "StructuredNavigation ایکسٹینشن توں گھدیاں ساریاں رہنمائی مثالاں دا JSON گھنو",
+	"apihelp-query+structurednavigationschema-summary": "رہنمائیاں دی JSON ساخت جانچݨ کیتے ورتیا ڳیا JSON خاکہ گھندی ہے۔",
+	"apihelp-query+structurednavigationschema-example": "رہنمائی JSON خاکہ گھنو",
+	"apihelp-query+structurednavigationnavigationdata-summary": "ݙتی ڳئی رہنمائی دا JSON مواد گھندی ہے۔",
+	"apihelp-query+structurednavigationnavigationdata-param-title": "وکی تے رہنمائی ناں تھاں وچ درست، موجود عنوان۔",
+	"apihelp-query+structurednavigationnavigationdata-example": "<kbd>Dontnod Entertainment</kbd> ناں دی رہنمائی دا JSON مواد گھنو",
+	"apihelp-query+structurednavigationnavigationhtml-summary": "عنوان نال رہنمائی دا نظارہ HTML ٹکڑے دے طور تے گھندی ہے۔",
+	"apihelp-query+structurednavigationnavigationhtml-param-title": "وکی تے رہنمائی ناں تھاں وچ درست، موجود عنوان۔",
+	"apihelp-query+structurednavigationnavigationhtml-example": "<kbd>Dontnod Entertainment</kbd> ناں دی رہنمائی دا نظارہ گھنو",
+	"apihelp-query+structurednavigationtitlesused-summary": "ݙتی ڳئی رہنمائی دے ورتے سارے عنوان گھندی ہے۔",
+	"apihelp-query+structurednavigationtitlesused-param-title": "وکی تے رہنمائی ناں تھاں وچ درست، موجود عنوان۔",
+	"apihelp-query+structurednavigationtitlesused-example": "<kbd>Dontnod Entertainment</kbd> ناں دی رہنمائی وچ ورتے سارے عنوان گھنو",
+	"structurednavigation-rest-api-not-enabled": "StructuredNavigation کیتے REST API تجرباتی ہے تے طے شدہ طور تے غیر فعال ہے۔ ایندے کیتے $wgStructuredNavigationEnableExperimentalAPI کوں true مقرر کرݨا پوندے۔ جے تساں سائٹ منتظم کائنی، مہربانی کرکے ایہ خصوصیت فعال کرݨ بارے اپݨے سائٹ منتظم نال ڳالھ کرو۔"
+}
