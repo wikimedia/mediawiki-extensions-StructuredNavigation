@@ -1,0 +1,28 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"structurednav-desc": "مضامین تے ورتݨ کیتے منظم، مشین پڑھݨ آلی نیویگیشن بݨاوݨ دی اجازت ݙیندے۔",
+	"structurednav-reserved-username": "StructuredNavigation سکرپٹ",
+	"structurednav-nav-not-found-title": "\"$1\" ناں دے موضوع تے نیویگیشن ہالے موجود کائنی۔",
+	"structurednav-nav-not-found-summary": "ہک کیوں نہ بݨاؤ؟",
+	"structurednav-nav-not-found-button-label": "نیویگیشن بݨاؤ",
+	"structurednav-nav-not-found-summary-not-logged-in": "اے نیویگیشن بݨاوݨ کیتے لاگ ان کرو یا کھاتہ بݨاؤ۔",
+	"structurednav-nav-not-found-button-label-not-logged-in": "لاگ ان کرو تے ترمیم کرو",
+	"structurednav-copy-label": "ایمبیڈ کوڈ",
+	"structurednav-copy-state-fail": "کلپ بورڈ تے کوڈ نقل کرݨ وچ ناکامی۔",
+	"structurednav-copy-state-success": "کوڈ کلپ بورڈ تے نقل تھی ڳیا۔",
+	"right-structurednav-create": "باقاعدہ رہنمائی بݨاوو",
+	"action-structurednav-create": "باقاعدہ رہنمائی بݨاؤ",
+	"right-structurednav-edit": "باقاعدہ رہنمائی دی ترمیم کرو",
+	"action-structurednav-edit": "باقاعدہ رہنمائی سودھو",
+	"specialpages-group-structurednav": "StructuredNavigation",
+	"navigationschema": "رہنمائی خاکہ",
+	"titlesusedinnavigation": "نیویگیشن وچ ورتے عنوان",
+	"specials-navigationschema-subtitle": "منظم نیویگیشناں کیتے JSON سکیما",
+	"specials-titlesusedinnavigation-legend": "نیویگیشن وچ ورتے عنوان",
+	"specials-titlesusedinnavigation-field-title-label": "نیویگیشن عنوان",
+	"specials-titlesusedinnavigation-field-title-placeholder": "نیویگیشن نام تھاں وچ ہک عنوان، مثال دے طور تے \"Dontnod Entertainment\""
+}
